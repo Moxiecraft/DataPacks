@@ -1,0 +1,16 @@
+{
+	"type" : "minecraft:crafting_shaped",
+	"pattern" : [
+		"222",
+		"212",
+		"222"
+		],
+	"key" : {
+		"1" : "minecraft:magenta_dye",
+		"2" : "minecraft:blue_wool"
+		},
+	"result" : {
+		"id" : "minecraft:magenta_wool",
+		"count" : 8
+		}
+}

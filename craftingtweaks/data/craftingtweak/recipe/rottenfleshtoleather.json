@@ -1,0 +1,16 @@
+{
+	"type" : "minecraft:crafting_shaped",
+	"pattern" : [
+		"222",
+		"212",
+		"222"
+		],
+	"key" : {
+		"1" : "minecraft:sugar",
+		"2" : "minecraft:rotten_flesh"
+		},
+	"result" : {
+		"id" : "minecraft:leather",
+		"count" : 4
+		}
+}

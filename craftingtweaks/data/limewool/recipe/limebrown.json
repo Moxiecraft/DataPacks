@@ -1,0 +1,16 @@
+{
+	"type" : "minecraft:crafting_shaped",
+	"pattern" : [
+		"222",
+		"212",
+		"222"
+		],
+	"key" : {
+		"1" : "minecraft:lime_dye",
+		"2" : "minecraft:brown_wool"
+		},
+	"result" : {
+		"id" : "minecraft:lime_wool",
+		"count" : 8
+		}
+}

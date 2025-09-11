@@ -1,0 +1,20 @@
+{
+  "parent": "moxiecraft:custom/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:book"
+    },
+    "title": "Informed Citizen",
+    "description": "You've read all the server rules!",
+    "background": "minecraft:block/cobbled_deepslate",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "Idunno": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

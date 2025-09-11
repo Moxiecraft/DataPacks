@@ -1,0 +1,16 @@
+{
+	"type" : "minecraft:crafting_shaped",
+	"pattern" : [
+		"222",
+		"212",
+		"222"
+		],
+	"key" : {
+		"1" : "minecraft:black_dye",
+		"2" : "minecraft:lime_concrete"
+		},
+	"result" : {
+		"id" : "minecraft:black_concrete",
+		"count" : 8
+		}
+}

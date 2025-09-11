@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "Custom advancements for Moxiecraft.",
+    "pack_format": 71,
+    "supported_formats": [61,71]
+  }
+}

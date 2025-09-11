@@ -1,0 +1,16 @@
+{
+	"type" : "minecraft:crafting_shaped",
+	"pattern" : [
+		"222",
+		"212",
+		"222"
+		],
+	"key" : {
+		"1" : "minecraft:yellow_dye",
+		"2" : "minecraft:orange_terracotta"
+		},
+	"result" : {
+		"id" : "minecraft:yellow_terracotta",
+		"count" : 8
+		}
+}

@@ -1,0 +1,16 @@
+{
+	"type" : "minecraft:crafting_shaped",
+	"pattern" : [
+		"222",
+		"212",
+		"222"
+		],
+	"key" : {
+		"1" : "minecraft:pink_dye",
+		"2" : "minecraft:magenta_terracotta"
+		},
+	"result" : {
+		"id" : "minecraft:pink_terracotta",
+		"count" : 8
+		}
+}

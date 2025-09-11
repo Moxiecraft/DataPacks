@@ -1,0 +1,16 @@
+{
+	"type" : "minecraft:crafting_shaped",
+	"pattern" : [
+		"222",
+		"212",
+		"222"
+		],
+	"key" : {
+		"1" : "minecraft:cyan_dye",
+		"2" : "minecraft:magenta_concrete"
+		},
+	"result" : {
+		"id" : "minecraft:cyan_concrete",
+		"count" : 8
+		}
+}

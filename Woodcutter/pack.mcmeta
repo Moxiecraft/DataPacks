@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "description": "A data pack that increases stonecutter functionality to also do wood items",
+    "pack_format": 71,
+    "supported_formats": [61,71]
+  }
+}

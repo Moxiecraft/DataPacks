@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:cherry_log"
+    },
+    "title": "Moxiecraft",
+    "description": "Moxiecraft advancements!",
+    "background": "minecraft:block/cobbled_deepslate",
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "foobar": {
+      "trigger": "minecraft:tick"
+    }
+  }
+}

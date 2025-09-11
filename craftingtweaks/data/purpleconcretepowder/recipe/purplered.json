@@ -1,0 +1,16 @@
+{
+	"type" : "minecraft:crafting_shaped",
+	"pattern" : [
+		"222",
+		"212",
+		"222"
+		],
+	"key" : {
+		"1" : "minecraft:purple_dye",
+		"2" : "minecraft:red_concrete_powder"
+		},
+	"result" : {
+		"id" : "minecraft:purple_concrete_powder",
+		"count" : 8
+		}
+}
